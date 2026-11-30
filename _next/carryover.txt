@@ -1,0 +1,3 @@
+_next/static/css/0ffdc0e49f885e1e.css
+_next/static/nN03tixVD9akyUqY4sAMC/_buildManifest.js
+_next/static/nN03tixVD9akyUqY4sAMC/_ssgManifest.js
