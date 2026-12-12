@@ -1,0 +1,2 @@
+_next/static/vPgaS7TnncuWlMF4Zx2qL/_buildManifest.js
+_next/static/vPgaS7TnncuWlMF4Zx2qL/_ssgManifest.js

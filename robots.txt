@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /*?*sort=
+Disallow: /*?*family=
+Disallow: /*?*colour=
+
+Sitemap: https://www.rushil.eu/sitemap.xml

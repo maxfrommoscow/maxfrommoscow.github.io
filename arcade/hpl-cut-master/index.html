@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f6f3">
+<title>HPL Cut Master · Rushil Decor</title>
+<meta name="description" content="HPL Cut Master: fit a furniture order on one HPL sheet and keep the largest offcut. A cutting game by Rushil Decor Europe.">
+<link rel="canonical" href="https://www.rushil.eu/arcade/hpl-cut-master/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rushil Decor Europe">
+<meta property="og:url" content="https://www.rushil.eu/arcade/hpl-cut-master/">
+<meta property="og:title" content="HPL Cut Master — a sheet cutting game by Rushil Decor">
+<meta property="og:description" content="Fit a furniture order on one 3660 × 1830 mm HPL sheet and keep the largest offcut. Three orders, hints, eight languages.">
+<meta property="og:image" content="https://www.rushil.eu/arcade/hpl-cut-master/assets/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HPL Cut Master: kitchen parts laid out on an oak-decor HPL sheet">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HPL Cut Master — a sheet cutting game by Rushil Decor">
+<meta name="twitter:description" content="Fit a furniture order on one 3660 × 1830 mm HPL sheet and keep the largest offcut.">
+<meta name="twitter:image" content="https://www.rushil.eu/arcade/hpl-cut-master/assets/preview.jpg">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="share.css">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="4aadf47a-96e1-4f2c-b7d0-795fc8b1f2f0" data-domains="www.rushil.eu"></script>
+<script defer src="i18n.js"></script>
+<script defer src="engine.js"></script>
+<script defer src="assets/matrix.js"></script>
+<script defer src="share.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a id="home" class="identity" href="/en/" data-t-label="home" data-t-title="home" aria-label="Back to Rushil.eu"><img src="assets/mark.svg" alt="" width="42" height="42"><span class="names"><span class="gname">HPL Cut Master</span><span class="by"><i class="rmark" aria-hidden="true"><i></i><i></i><i class="b"></i><i></i><i class="r"></i><i></i><i class="b"></i><i></i><i></i></i>RUSHIL DECOR</span></span></a>
+    <div class="controls">
+      <select id="lang" data-t-label="lang" data-t-title="lang" aria-label="Language"></select>
+      <button id="sound" class="iconBtn" title="Turn sound on" aria-label="Turn sound on" aria-pressed="false"></button>
+      <button id="rules" data-t-label="rules" aria-label="How to play"><i data-icon="help"></i><span data-t="rules">How to play</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="summary">
+    <div class="order">
+      <div id="number"></div>
+      <h1><button id="orders" aria-haspopup="dialog"><span id="title"></span><i data-icon="down"></i></button></h1>
+    </div>
+    <div class="stats">
+      <div><i data-icon="chart"></i><span data-t="used">Used</span><strong id="percent"></strong></div>
+      <div><i data-icon="crop"></i><span data-t="rest">Largest offcut</span><strong id="rest"></strong></div>
+      <div><i data-icon="clock"></i><span data-t="time">Time</span><strong id="time">00:00</strong></div>
+    </div>
+  </section>
+  <div id="rival" hidden>
+    <div><strong id="rivalTitle"></strong><span id="rivalStats"></span></div>
+    <button id="leaveDuel" aria-label="Leave challenge"><i data-icon="x"></i></button>
+  </div>
+  <div class="game">
+    <section class="mat" data-t-label="mat" aria-label="HPL cutting">
+      <div class="material">
+        <div class="finish"><span class="grain"></span><b id="decor"></b><span id="code"></span></div>
+        <div class="spec"><i data-icon="grain"></i><span data-t="along">Along the sheet</span><em></em><i data-icon="cut"></i><span data-t="kerf">4 mm saw kerf</span></div>
+      </div>
+      <div class="work">
+        <div class="datum">
+          <div class="rule across"><span data-num="3660">3660 mm</span></div>
+          <div class="rule along"><span data-num="1830">1830 mm</span></div>
+          <div id="sheet" class="grain" role="group" data-t-label="sheet" aria-label="HPL sheet 3660 by 1830 mm">
+            <div class="etched" aria-hidden="true"></div>
+            <div id="pieces"></div>
+            <div id="waste" hidden></div>
+            <div id="ghost" hidden></div>
+          </div>
+        </div>
+        <div role="status" id="notice"></div>
+      </div>
+      <div class="tools">
+        <div class="cluster">
+          <button id="undo" data-t-label="undoL" data-t-title="undo"><i data-icon="undo"></i></button>
+          <button id="redo" data-t-label="redoL" data-t-title="redo"><i data-icon="redo"></i></button>
+          <em></em>
+          <button id="rotate" data-t-label="rotateL" data-t-title="rotate"><i data-icon="rotate"></i><span data-t="rotate">Rotate</span></button>
+          <button id="remove" data-t-label="removeL" data-t-title="remove"><i data-icon="trash"></i></button>
+        </div>
+        <div class="cluster">
+          <button id="tip"><i data-icon="bulb"></i><span data-t="tip">Hint</span></button>
+          <button id="reset" data-t-label="reset" data-t-title="reset"><i data-icon="reset"></i></button>
+        </div>
+      </div>
+    </section>
+    <aside id="tray">
+      <div class="tray-title"><h2 data-t="tray">Parts in this order</h2><span id="count"></span></div>
+      <div class="progress"><div id="fill"></div></div>
+      <div id="types" data-t-label="types" aria-label="List of parts"></div>
+      <div class="bottom">
+        <div id="guide" aria-live="polite"></div>
+        <button id="place" class="primary"></button>
+      </div>
+    </aside>
+    <aside id="finish" hidden>
+      <div id="medal"></div><h2 id="done"></h2>
+      <div id="outcome"></div>
+      <div class="result-details"></div>
+      <button class="secondary" id="shareResult"><i data-icon="share"></i><span id="shareLabel"></span></button>
+      <button class="primary" id="next"></button>
+      <button id="improve" class="secondary" data-t="improve">Improve the layout</button>
+      <div class="site-links"><a id="rushil-decor" class="secondary" href="/en/decors/" data-t="decorLink">View the decor</a><a id="rushil-samples" class="secondary" href="/en/request-samples/" data-t="samples">Request samples</a></div>
+    </aside>
+  </div>
+  <footer>
+    <div id="mission"><i data-icon="target"></i><span id="goal"></span></div>
+    <div class="record"><i data-icon="trophy"></i><span id="best"></span></div>
+  </footer>
+</main>
+<dialog id="dialog" aria-labelledby="modalHeading"><div class="modal">
+  <button id="close" class="iconBtn" data-t-label="close" aria-label="Close"><i data-icon="x"></i></button>
+  <h2 id="modalHeading"></h2><div id="content"></div>
+</div></dialog>
+</body></html>
