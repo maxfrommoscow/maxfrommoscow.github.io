@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="et"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Plaatide lõikeplaan · Rushil Cut Planner</title><meta name="description" content="Võrrelge HPL-, MDF-, vineer- ja OSB-plaatide mõõte, kulu ja lõikeplaane.">
+<meta name="theme-color" content="#f7f7f4"><meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://www.rushil.eu/tools/cut-planner/et/">
+<link rel="alternate" hreflang="en" href="https://www.rushil.eu/tools/cut-planner/en/">
+<link rel="alternate" hreflang="ru" href="https://www.rushil.eu/tools/cut-planner/ru/">
+<link rel="alternate" hreflang="de" href="https://www.rushil.eu/tools/cut-planner/de/">
+<link rel="alternate" hreflang="pl" href="https://www.rushil.eu/tools/cut-planner/pl/">
+<link rel="alternate" hreflang="nl" href="https://www.rushil.eu/tools/cut-planner/nl/">
+<link rel="alternate" hreflang="lt" href="https://www.rushil.eu/tools/cut-planner/lt/">
+<link rel="alternate" hreflang="lv" href="https://www.rushil.eu/tools/cut-planner/lv/">
+<link rel="alternate" hreflang="et" href="https://www.rushil.eu/tools/cut-planner/et/">
+<link rel="alternate" hreflang="x-default" href="https://www.rushil.eu/tools/cut-planner/en/">
+<meta property="og:type" content="website"><meta property="og:title" content="Plaatide lõikeplaan · Rushil Cut Planner">
+<meta property="og:description" content="Võrrelge HPL-, MDF-, vineer- ja OSB-plaatide mõõte, kulu ja lõikeplaane."><meta property="og:url" content="https://www.rushil.eu/tools/cut-planner/et/">
+<meta property="og:image" content="https://www.rushil.eu/tools/cut-planner/assets/social.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/mark.svg"><link rel="stylesheet" href="../style.css">
+<script async src="https://cloud.umami.is/script.js" data-website-id="4aadf47a-96e1-4f2c-b7d0-795fc8b1f2f0" data-domains="www.rushil.eu" data-exclude-search="true" data-exclude-hash="true"></script><script defer src="../track.js"></script><script defer src="words.js"></script><script defer src="../engine.js"></script><script defer src="../report.js"></script><script defer src="../app.js"></script>
+</head><body>
+<header><div class="wrap bar">
+<a class="brand" data-site="" aria-label="Tagasi Rushili" href="https://www.rushil.eu/et/"><img width="19" height="19" src="../assets/mark.svg" alt="">RUSHIL DECOR</a>
+<span class="product">Cut Planner</span>
+<a class="text guide" href="#help">Juhend</a><label class="lang"><span>ET⌄</span><select id="lang" aria-label="Eesti"><option value="en" >EN · English</option><option value="ru" >RU · Русский</option><option value="de" >DE · Deutsch</option><option value="pl" >PL · Polski</option><option value="nl" >NL · Nederlands</option><option value="lt" >LT · Lietuvių</option><option value="lv" >LV · Latviešu</option><option value="et" selected>ET · Eesti</option></select></label>
+<a class="sample" data-site="request-samples/" href="https://www.rushil.eu/et/request-samples/">Telli näidised<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-6-6 6 6-6 6"/></svg></a></div></header>
+<main class="wrap">
+<div class="intro"><div><h1>Plaatide lõikeplaan</h1><p>Võrrelge HPL-, MDF-, vineer- ja OSB-plaatide mõõte, kulu ja lõikeplaane.</p></div>
+<div class="tools">
+<button id="new"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Uus</button><button id="open"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 13v7h16v-7"/></svg>Ava</button>
+<button id="share"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 15l6-6m-5-3 1-1a5 5 0 0 1 7 7l-1 1m-3 5-1 1a5 5 0 0 1-7-7l1-1"/></svg>Jaga</button><button id="export" class="black"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>Ekspordi</button></div></div>
+<div id="banner" role="status" hidden></div>
+<button id="jump" class="black" hidden><span>Lõikeplaan ↓</span><b id="quick"></b></button>
+<div class="grid">
+<section id="editor" class="panel">
+<div class="editorTop"><h2>Projekti nimi</h2><button class="text" id="examples">Näited ↓</button></div>
+<div class="projectName"><input id="name" aria-label="Projekti nimi" placeholder="Projekti nimi" maxlength="60" autocomplete="off"><span id="example">Näide</span></div>
+<div class="formLine"><label class="field"><span>Materjal</span><select id="mat"></select></label><label class="field"><span>Paksus · mm</span><input id="thick" autocomplete="off" inputmode="decimal" maxlength="10" placeholder="mm"></label><label class="field"><span>Saetee · mm</span><input id="kerf" autocomplete="off" inputmode="decimal" maxlength="10" ></label><label class="field"><span>Servavaru · mm</span><input id="trim" autocomplete="off" inputmode="decimal" maxlength="10" ></label></div>
+<div class="prices"><label class="field"><span>Valuuta</span><select id="money"></select></label><label class="field"><span>Hind / m²</span><input id="price" autocomplete="off" inputmode="decimal" maxlength="10" placeholder="Valikuline"></label></div>
+<div class="divider"></div>
+<div class="sectionTop"><h2>Detailide loend <span id="num"></span></h2><button id="import" class="text">Kleebi / CSV</button></div>
+<div class="units">mm</div><div class="line labels"><small>Detail</small><small>Pikkus</small><small>Laius</small><small>Kogus</small><small>Süü</small></div>
+<div id="lines"></div>
+<button class="add" id="add"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Lisa detail</button>
+<p class="hint">R lubab pöörata 90°. L seab detaili pikkuse piki plaati, W risti. Plaadi pikkus kulgeb vasakult paremale.</p>
+<details id="stocks"><summary>Plaadiformaadid <span id="stockCount"></span></summary>
+<p class="hint">Iga rida on eraldi variant. Tühja hinna puhul kehtib üldhind. Mõõdud on näited. Kinnitage mõõdud, suund ja saadavus tarnijaga.</p>
+<div class="stockLine labels"><small>Pikkus</small><small>Laius</small><small>Hind / m²</small></div><div id="sizes"></div>
+<div class="row"><select id="preset" aria-label="Plaadiformaadid"></select><button class="add" id="addSize"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Lisa formaat</button></div></details>
+<p id="validation" role="alert" hidden></p>
+<button class="primary" id="calc">Arvuta lõikeplaan<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-6-6 6 6-6 6"/></svg></button>
+<div class="remember"><label><input id="remember" type="checkbox">Jäta seadmesse meelde</label><button class="text" id="restore" hidden>Taasta projekt</button></div>
+</section>
+<section id="result" aria-label="Lõikeplaan" tabindex="-1"><div class="panel wait">Laadimine…</div></section>
+</div>
+<section id="help"><h2>Juhend</h2>
+<div class="guideCols"><article><h3>Lõikeplaan</h3><p>Ainult läbivad sirglõiked. Mitu varianti formaadi kohta, miinimum pole tagatud. Servavaru sisaldab kogu kärbet. Viimane saetee võib ulatuda üle serva.</p><p>Esialgne plaan. Enne tootmist kontrolli mõõte, varu ja lõikejärjekorda.</p></article><article><h3>Materjalikulu</h3><p>Üks materjal projekti kohta. Väljatulek on detailide osa ostupinnast. Tervete plaatide kulu jaotatakse detailide pindala järgi. Töö, veo ja jääkide väärtuseta. Puuduvate hindade korral võrreldakse pinda.</p><p>Iga rida on eraldi variant. Tühja hinna puhul kehtib üldhind. Mõõdud on näited. Kinnitage mõõdud, suund ja saadavus tarnijaga.</p></article><article><h3>Lõikejärjekord</h3><p>Kärbi esmalt neli serva. Algus algse plaadi vasakus ülanurgas. X vertikaalselt tooriku vasakust servast, Y horisontaalselt ülalt. Saetee jääb mõõdu taha.</p><p>1–60 rida, kuni 500 detaili · 1–8 formaati.</p></article></div></section>
+</main>
+<footer><div class="wrap"><a href="../../studio/index.html?lang=et">← Rushil Professional Tools</a><a data-site="guides/panel-formats-and-yield/" href="https://www.rushil.eu/et/guides/panel-formats-and-yield/">Mõõdud ja väljatulek</a><a data-site="decors/" href="https://www.rushil.eu/et/decors/">Vaata dekoore</a><a data-site="request-samples/" href="https://www.rushil.eu/et/request-samples/">Telli näidised</a></div></footer>
+<dialog id="dialog" aria-labelledby="modalTitle"><div class="modal"><button id="close" aria-label="Sulge">×</button><h2 id="modalTitle"></h2><div id="body"></div><p role="status" id="message"></p></div></dialog>
+<input type="file" id="file" hidden><div id="live" class="sr" role="status"></div>
+</body></html>

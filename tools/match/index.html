@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Decor Match · Rushil Decor</title>
+<meta name="description" content="Find similar HPL colours from a photo or HEX code. Compare Rushil decors, share a palette and request physical samples.">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f5f4ef">
+<meta property="og:type" content="website"><meta property="og:title" content="Decor Match · Rushil Decor">
+<meta property="og:image" content="https://www.rushil.eu/tools/match/assets/social.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="../canonical.js" data-langs="en,de,nl,pl,lt,lv,et,ru"></script><script async src="https://cloud.umami.is/script.js" data-website-id="4aadf47a-96e1-4f2c-b7d0-795fc8b1f2f0" data-domains="www.rushil.eu" data-exclude-search="true" data-exclude-hash="true"></script><script defer src="track.js"></script><script defer src="config.js"></script><script defer src="catalog.js"></script><script defer src="core.js"></script>
+<script defer src="words.js"></script><script defer src="assets/matrix.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+ <a id="brand"><img src="assets/mark.svg" width="21" height="21" alt="">RUSHIL DECOR</a>
+ <span class="sub">Decor Match</span><div id="actions"></div>
+ <select id="lang" aria-label="Language"></select>
+</div></header>
+<main class="wrap">
+ <div id="head"></div>
+ <p hidden id="alert" role="status"></p>
+ <div id="work">
+  <div class="panel source">
+   <div id="stage">
+    <div id="area" tabindex="0" role="application">
+     <canvas id="photo"></canvas><i id="marker" hidden></i><canvas id="lens" width="160" height="160" hidden></canvas>
+    </div>
+    <div id="badge"></div>
+   </div>
+   <div id="under"></div>
+  </div>
+  <section class="panel right">
+   <div id="controls"></div><div id="grid"></div>
+  </section>
+ </div>
+ <div id="landing" hidden></div>
+ <div id="bottom"></div>
+</main>
+<footer class="wrap" id="foot"></footer>
+<div id="tray" hidden></div>
+<input type="file" id="upload" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" hidden>
+<input type="file" id="camera" accept="image/*" capture="environment" hidden>
+<dialog id="modal" aria-labelledby="modalTitle">
+ <div class="inner"><div class="mHead"><h2 id="modalTitle"></h2><button id="close" type="button">×</button></div>
+ <div id="box"></div><div id="msg" role="status"></div></div>
+</dialog><noscript>Enable JavaScript to use Decor Match.</noscript>
+</body></html>
