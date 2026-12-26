@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rushil Materials Academy</title>
+<meta name="description" content="How to compare HPL worktop offers. A 10-minute animated course with a bilingual project brief.">
+<link rel="stylesheet" href="style.css">
+<script defer src="../canonical.js" data-langs="en,ru"></script><script async src="https://cloud.umami.is/script.js" data-website-id="4aadf47a-96e1-4f2c-b7d0-795fc8b1f2f0" data-domains="www.rushil.eu" data-exclude-search="true" data-exclude-hash="true"></script><script defer src="track.js"></script><script defer src="../home-link.js"></script>
+<script defer src="data.js"></script><script defer src="film.js"></script><script defer src="cost.js"></script><script defer src="player.js"></script>
+</head>
+<body>
+<header><div class="top wrap">
+<a class="brand" data-home href="/en/" aria-label="Rushil.eu"><svg width="37" height="31" viewBox="0 0 42 36" aria-hidden="true"><path fill="#143730" d="M1 25 21 15 41 25 21 35Z"/><path fill="#f3aa54" stroke="#fff" d="M1 18 21 8 41 18 21 28Z"/><path fill="#e85e38" stroke="#fff" d="M1 10 21 1 41 10 21 20Z"/></svg>RUSHIL <span>Materials Academy</span></a>
+<nav><a href="#brief" id="go" data-i="К заданию|Project brief"></a><button type="button" id="lang" aria-label="English / Русский">EN</button></nav>
+</div></header>
+<main class="wrap">
+<p class="tag" data-i="Практикум   /   01      ·      Мебель и поверхности|Case study   /   01      ·      Furniture and surfaces"></p>
+<h1 data-i="Одна кухня, две сметы|One kitchen, two quotes"></h1>
+<p class="lead" data-i="Как сравнить HPL на плите и компактный ламинат, рассчитать цену готовой детали и составить запрос поставщику.|Compare HPL on a board with compact laminate, calculate finished cost and prepare a supplier brief."></p>
+<section class="layout" aria-label="Rushil Materials Academy">
+<div class="player">
+<div class="stage" id="stage">
+<canvas id="canvas" width="1280" height="720" aria-hidden="true"></canvas>
+</div>
+<div class="live" id="live"><strong id="headline"></strong><p id="caption"></p></div>
+<div class="controls">
+<input type="range" min="0" max="648" value="0" step="0.1" id="range">
+<div class="buttons">
+<button id="play" class="primary" type="button"></button>
+<button id="back" type="button">−9 s</button>
+<output id="time">00:00 / 10:48</output>
+<button id="voice" type="button" aria-pressed="false"></button>
+<select id="speed" aria-label="Speed / Скорость"><option value="0.8">0.8×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select>
+</div></div>
+<p role="status" id="message"></p>
+</div>
+<aside>
+<h2 data-i="Содержание|Chapters"></h2>
+<div id="chapters"></div>
+<button type="button" class="minor" id="link" data-i="Ссылка на эту главу|Copy chapter link"></button>
+<input id="address" readonly hidden aria-label="URL">
+</aside>
+</section>
+<div class="below"><details id="transcript"><summary data-i="Текст курса и переход к сцене|Transcript and scene index"></summary><div id="transbody"></div></details>
+<p data-i="Голос зависит от браузера и доступных языков устройства. Текст всех сцен можно прочитать без звука.|Read-aloud depends on your browser and available voices. All scenes are captioned."></p></div>
+<section class="cost" id="cost">
+<p class="tag" data-i="Практика   /   05|Practice   /   05"></p>
+<h2 data-i="Сравнить две сметы|Compare two quotes"></h2>
+<p data-i="Используйте одинаковый состав работ и единую базу цен. Выход деталей возьмите из раскроя. Стоимость остатков в расчёт не входит.|Use the same scope and pricing basis. Enter the yield from a cutting plan. Offcuts have no resale value in this example."></p>
+<div class="costgrid" id="costgrid"></div>
+<div class="total"><p id="costanswer" aria-live="polite"></p><button id="resetcost" data-i="Вернуть пример|Reset example"></button></div>
+</section>
+<section class="work" id="brief">
+<div class="sides"><div><p class="tag" data-i="Практика   /   Заявка|Practice   /   Enquiry"></p><h2 data-i="Запрос на столешницу|Worktop enquiry"></h2>
+<p data-i="Заполните то, что уже известно. Для остальных параметров в письме появятся вопросы. При смене языка ваш собственный текст сохраняется без перевода.|Fill in what you know. Missing details will become questions. Switching language leaves your own entries unchanged."></p>
+<div id="fields"></div>
+<div class="checks"><label><input id="sink" type="checkbox" checked><span data-i="Предусмотрен вырез под мойку|Sink cut-out required"></span></label>
+<label><input id="swatch" type="checkbox" checked><span data-i="Нужен физический образец|Physical sample requested"></span></label></div>
+</div>
+<div class="paper"><div class="paperhead"><span data-i="Черновик письма|Enquiry draft"></span><b id="letterlang"></b></div>
+<pre id="result"></pre>
+<div class="actions"><button type="button" id="copy" class="primary" data-i="Копировать|Copy"></button><button type="button" id="save" data-i="Скачать TXT|Save TXT"></button><button id="print" type="button" data-i="Печать / PDF|Print / PDF"></button></div>
+<p id="saved" role="status"></p>
+</div></div>
+<p class="small" data-i="Письмо никуда не отправляется. Перед отправкой приложите чертёж и проверьте данные. После закрытия страницы введённые значения могут пропасть.|Nothing is sent. Check the details and attach the drawing before sending. Your entries may be lost when you close the page."></p>
+</section>
+<section class="related" hidden id="related"><h2 data-i="Дальше по проекту|Next steps"></h2><nav id="links"></nav></section>
+<footer><span data-i="Независимый учебный материал. Схемы условны, цены учебные. Подтвердите параметры, доступность и применимость конкретной серии у поставщика.|Independent learning material. Diagrams are schematic and prices illustrative. Confirm suitability, specifications and availability with the supplier."></span></footer>
+</main></body></html>

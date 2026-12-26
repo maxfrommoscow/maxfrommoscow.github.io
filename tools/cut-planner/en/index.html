@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sheet cutting optimizer · Rushil Cut Planner</title><meta name="description" content="Compare sheet sizes, material costs and cutting layouts for HPL, MDF, plywood, OSB and more.">
+<meta name="theme-color" content="#f7f7f4"><meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://www.rushil.eu/tools/cut-planner/en/">
+<link rel="alternate" hreflang="en" href="https://www.rushil.eu/tools/cut-planner/en/">
+<link rel="alternate" hreflang="ru" href="https://www.rushil.eu/tools/cut-planner/ru/">
+<link rel="alternate" hreflang="de" href="https://www.rushil.eu/tools/cut-planner/de/">
+<link rel="alternate" hreflang="pl" href="https://www.rushil.eu/tools/cut-planner/pl/">
+<link rel="alternate" hreflang="nl" href="https://www.rushil.eu/tools/cut-planner/nl/">
+<link rel="alternate" hreflang="lt" href="https://www.rushil.eu/tools/cut-planner/lt/">
+<link rel="alternate" hreflang="lv" href="https://www.rushil.eu/tools/cut-planner/lv/">
+<link rel="alternate" hreflang="et" href="https://www.rushil.eu/tools/cut-planner/et/">
+<link rel="alternate" hreflang="x-default" href="https://www.rushil.eu/tools/cut-planner/en/">
+<meta property="og:type" content="website"><meta property="og:title" content="Sheet cutting optimizer · Rushil Cut Planner">
+<meta property="og:description" content="Compare sheet sizes, material costs and cutting layouts for HPL, MDF, plywood, OSB and more."><meta property="og:url" content="https://www.rushil.eu/tools/cut-planner/en/">
+<meta property="og:image" content="https://www.rushil.eu/tools/cut-planner/assets/social.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/mark.svg"><link rel="stylesheet" href="../style.css">
+<script async src="https://cloud.umami.is/script.js" data-website-id="4aadf47a-96e1-4f2c-b7d0-795fc8b1f2f0" data-domains="www.rushil.eu" data-exclude-search="true" data-exclude-hash="true"></script><script defer src="../track.js"></script><script defer src="words.js"></script><script defer src="../engine.js"></script><script defer src="../report.js"></script><script defer src="../app.js"></script>
+</head><body>
+<header><div class="wrap bar">
+<a class="brand" data-site="" aria-label="Back to Rushil" href="https://www.rushil.eu/en/"><img width="19" height="19" src="../assets/mark.svg" alt="">RUSHIL DECOR</a>
+<span class="product">Cut Planner</span>
+<a class="text guide" href="#help">Guide</a><label class="lang"><span>EN⌄</span><select id="lang" aria-label="English"><option value="en" selected>EN · English</option><option value="ru" >RU · Русский</option><option value="de" >DE · Deutsch</option><option value="pl" >PL · Polski</option><option value="nl" >NL · Nederlands</option><option value="lt" >LT · Lietuvių</option><option value="lv" >LV · Latviešu</option><option value="et" >ET · Eesti</option></select></label>
+<a class="sample" data-site="request-samples/" href="https://www.rushil.eu/en/request-samples/">Request samples<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-6-6 6 6-6 6"/></svg></a></div></header>
+<main class="wrap">
+<div class="intro"><div><h1>Sheet cutting optimizer</h1><p>Compare sheet sizes, material costs and cutting layouts for HPL, MDF, plywood, OSB and more.</p></div>
+<div class="tools">
+<button id="new"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>New</button><button id="open"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 13v7h16v-7"/></svg>Open</button>
+<button id="share"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 15l6-6m-5-3 1-1a5 5 0 0 1 7 7l-1 1m-3 5-1 1a5 5 0 0 1-7-7l1-1"/></svg>Share</button><button id="export" class="black"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>Export</button></div></div>
+<div id="banner" role="status" hidden></div>
+<button id="jump" class="black" hidden><span>Cutting plan ↓</span><b id="quick"></b></button>
+<div class="grid">
+<section id="editor" class="panel">
+<div class="editorTop"><h2>Project name</h2><button class="text" id="examples">Examples ↓</button></div>
+<div class="projectName"><input id="name" aria-label="Project name" placeholder="Project name" maxlength="60" autocomplete="off"><span id="example">Example</span></div>
+<div class="formLine"><label class="field"><span>Material</span><select id="mat"></select></label><label class="field"><span>Thickness · mm</span><input id="thick" autocomplete="off" inputmode="decimal" maxlength="10" placeholder="mm"></label><label class="field"><span>Saw kerf · mm</span><input id="kerf" autocomplete="off" inputmode="decimal" maxlength="10" ></label><label class="field"><span>Trim per edge · mm</span><input id="trim" autocomplete="off" inputmode="decimal" maxlength="10" ></label></div>
+<div class="prices"><label class="field"><span>Currency</span><select id="money"></select></label><label class="field"><span>Price / m²</span><input id="price" autocomplete="off" inputmode="decimal" maxlength="10" placeholder="Optional"></label></div>
+<div class="divider"></div>
+<div class="sectionTop"><h2>Cut list <span id="num"></span></h2><button id="import" class="text">Paste / CSV</button></div>
+<div class="units">mm</div><div class="line labels"><small>Part</small><small>Length</small><small>Width</small><small>Qty</small><small>Grain</small></div>
+<div id="lines"></div>
+<button class="add" id="add"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Add part</button>
+<p class="hint">R allows a 90° turn. L keeps the part length along the sheet length, W across it. The sheet length runs left to right.</p>
+<details id="stocks"><summary>Sheet sizes <span id="stockCount"></span></summary>
+<p class="hint">Each row is a separate scenario. A blank price uses the common rate. Dimensions are examples. Confirm sizes, grain and availability with your supplier.</p>
+<div class="stockLine labels"><small>Length</small><small>Width</small><small>Price / m²</small></div><div id="sizes"></div>
+<div class="row"><select id="preset" aria-label="Sheet sizes"></select><button class="add" id="addSize"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Add size</button></div></details>
+<p id="validation" role="alert" hidden></p>
+<button class="primary" id="calc">Calculate layout<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-6-6 6 6-6 6"/></svg></button>
+<div class="remember"><label><input id="remember" type="checkbox">Remember on this device</label><button class="text" id="restore" hidden>Restore last project</button></div>
+</section>
+<section id="result" aria-label="Cutting plan" tabindex="-1"><div class="panel wait">Loading…</div></section>
+</div>
+<section id="help"><h2>Guide</h2>
+<div class="guideCols"><article><h3>Cutting plan</h3><p>Straight through-cuts only. Several layouts are tested per size, with no guarantee of the absolute minimum. The trim is the full allowance per edge. A final kerf may extend past the edge.</p><p>Planning estimate. Check dimensions, saw clearance and cut order before production.</p></article><article><h3>Material cost</h3><p>One material per project. Yield is net part area divided by purchased area. Full sheets are charged, allocated by part area. No labour, delivery or offcut credit. Without all prices, ranking uses area.</p><p>Each row is a separate scenario. A blank price uses the common rate. Dimensions are examples. Confirm sizes, grain and availability with your supplier.</p></article><article><h3>Cut sequence</h3><p>Trim all four edges first. Coordinates start at the top left of the original sheet. X cuts vertically from the left of the current blank, Y horizontally from its top. Keep the offset side. Kerf goes on the far side.</p><p>1–60 rows, up to 500 parts · Use 1–8 sizes.</p></article></div></section>
+</main>
+<footer><div class="wrap"><a href="../../studio/index.html?lang=en">← Rushil Professional Tools</a><a data-site="guides/panel-formats-and-yield/" href="https://www.rushil.eu/en/guides/panel-formats-and-yield/">Sheet sizes and yield</a><a data-site="decors/" href="https://www.rushil.eu/en/decors/">Explore decors</a><a data-site="request-samples/" href="https://www.rushil.eu/en/request-samples/">Request samples</a></div></footer>
+<dialog id="dialog" aria-labelledby="modalTitle"><div class="modal"><button id="close" aria-label="Close">×</button><h2 id="modalTitle"></h2><div id="body"></div><p role="status" id="message"></p></div></dialog>
+<input type="file" id="file" hidden><div id="live" class="sr" role="status"></div>
+</body></html>

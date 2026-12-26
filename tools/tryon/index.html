@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Decor Try-On · Rushil Decor</title>
+<meta name="description" content="Upload a photo of your kitchen or room, mark a flat surface and see Rushil HPL decors on it. The photo stays on your device.">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f4f4f0">
+<meta property="og:type" content="website"><meta property="og:title" content="Decor Try-On · Rushil Decor">
+<meta property="og:image" content="https://www.rushil.eu/tools/studio/assets/kitchen.webp">
+<link rel="icon" href="../match/assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="../canonical.js" data-langs="en,de,nl,pl,lt,lv,et,ru"></script><script async src="https://cloud.umami.is/script.js" data-website-id="4aadf47a-96e1-4f2c-b7d0-795fc8b1f2f0" data-domains="www.rushil.eu" data-exclude-search="true" data-exclude-hash="true"></script><script defer src="track.js"></script>
+<script defer src="../match/catalog.js"></script><script defer src="../match/core.js"></script>
+<script defer src="words.js"></script><script defer src="core.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+ <a id="brand"><img src="../match/assets/mark.svg" width="21" height="21" alt="">RUSHIL DECOR</a>
+ <span class="sub">Decor Try-On</span>
+ <a id="tools"></a><select id="lang" aria-label="Language"></select>
+</div></header>
+<main class="wrap">
+ <div class="heading">
+  <div><h1 data-t="title"></h1><p data-t="intro"></p></div>
+  <div class="files"><div class="row"><button type="button" class="red" id="pick" data-t="upload"></button><button type="button" id="shoot" data-t="camera"></button></div><small data-t="privacy"></small></div>
+ </div>
+ <p id="alert" role="alert" hidden></p>
+ <div id="work">
+  <section class="panel source">
+   <div id="stage"><canvas id="view" role="img"></canvas><svg id="outline" aria-hidden="true"><polygon></polygon></svg><div id="pins"></div><canvas id="lens" width="240" height="240" aria-hidden="true" hidden></canvas><span id="badge" data-t="demo"></span></div>
+   <p id="hint" data-t="hint"></p>
+   <div class="row tools"><button type="button" id="before" aria-pressed="false" data-t="before"></button><button type="button" id="turn" data-t="turn"></button><button type="button" id="reset" data-t="reset"></button></div>
+   <div class="sliders">
+    <label><span data-t="width"></span><output id="widthOut"></output><input type="range" id="width" min="30" max="600" step="5"></label>
+    <label><span data-t="shadows"></span><output id="shadowsOut"></output><input type="range" id="shadows" min="0" max="150" step="5"></label>
+    <label><span data-t="light"></span><output id="lightOut"></output><input type="range" id="light" min="40" max="140" step="2"></label>
+   </div>
+  </section>
+  <section class="panel right">
+   <div id="chosen"></div>
+   <div class="row main"><a class="btn red" id="samples" target="_blank" rel="noopener" data-t="samples"></a><button type="button" class="ink" id="save" data-t="save"></button></div>
+   <p id="status" role="status"></p>
+   <input type="search" id="search" autocomplete="off" enterkeyhint="search">
+   <div class="families" id="families"></div>
+   <small id="count" role="status"></small>
+   <div id="grid"></div>
+   <button type="button" id="more" data-t="more" hidden></button>
+  </section>
+ </div>
+ <p class="fine" data-t="note"></p>
+</main>
+<input type="file" id="upload" accept="image/*" hidden><input type="file" id="camera" accept="image/*" capture="environment" hidden>
+<noscript>Enable JavaScript to use Decor Try-On.</noscript>
+</body></html>

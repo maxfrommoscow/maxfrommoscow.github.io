@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 164">
+<defs><path id="rib" d="M0 0v40" fill="none" stroke="#1b3034" opacity=".22" stroke-width="3"/><g id="wall">
+<path fill="currentColor" d="M0 0h150v52H0z"/><path d="M2 3h146M2 49h146" fill="none" stroke="#15272b" stroke-width="3" opacity=".3"/>
+<g transform="translate(7 6)"><use href="#rib" x="0"/><use href="#rib" x="8"/><use href="#rib" x="16"/><use href="#rib" x="24"/><use href="#rib" x="32"/><use href="#rib" x="40"/><use href="#rib" x="48"/><use href="#rib" x="56"/><use href="#rib" x="64"/><use href="#rib" x="72"/><use href="#rib" x="80"/><use href="#rib" x="88"/><use href="#rib" x="96"/><use href="#rib" x="104"/><use href="#rib" x="112"/><use href="#rib" x="120"/><use href="#rib" x="128"/><use href="#rib" x="136"/></g>
+<text fill="#fff" font-size="12" font-weight="bold" font-family="Arial,sans-serif" x="11" y="31">RUSHIL</text></g>
+<g id="door"><path d="M0 0h56v52H0z" fill="#172022" opacity=".35"/><path d="M3 4h50v44H3zM28 4v44M10 6v40M20 6v40M36 6v40M46 6v40" fill="none" stroke="#fff" stroke-width="1.5" opacity=".55"/></g></defs>
+<g transform="translate(95 54)"><path d="M-56 -19L94 -52 150 -33 0 0Z" fill="#ef7971"/>
+<g transform="matrix(1 -.22 0 1 0 0)" color="#ce342e"><use href="#wall"/></g>
+<g transform="matrix(1 .34 0 1 -56 -19)"><path d="M0 0h56v52H0z" fill="#d14236"/><use href="#door"/></g>
+</g>
+<g transform="translate(95 106)"><path d="M-56 -19L94 -52 150 -33 0 0Z" fill="#d6e5dc"/>
+<g transform="matrix(1 -.22 0 1 0 0)" color="#7d9e91"><use href="#wall"/></g>
+<g transform="matrix(1 .34 0 1 -56 -19)"><path d="M0 0h56v52H0z" fill="#91ab9f"/><use href="#door"/></g></g></svg>

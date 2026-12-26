@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="nl"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zaagplan voor plaatmateriaal · Rushil Cut Planner</title><meta name="description" content="Vergelijk plaatformaten, materiaalkosten en zaagplannen voor HPL, MDF, multiplex, OSB en meer.">
+<meta name="theme-color" content="#f7f7f4"><meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://www.rushil.eu/tools/cut-planner/nl/">
+<link rel="alternate" hreflang="en" href="https://www.rushil.eu/tools/cut-planner/en/">
+<link rel="alternate" hreflang="ru" href="https://www.rushil.eu/tools/cut-planner/ru/">
+<link rel="alternate" hreflang="de" href="https://www.rushil.eu/tools/cut-planner/de/">
+<link rel="alternate" hreflang="pl" href="https://www.rushil.eu/tools/cut-planner/pl/">
+<link rel="alternate" hreflang="nl" href="https://www.rushil.eu/tools/cut-planner/nl/">
+<link rel="alternate" hreflang="lt" href="https://www.rushil.eu/tools/cut-planner/lt/">
+<link rel="alternate" hreflang="lv" href="https://www.rushil.eu/tools/cut-planner/lv/">
+<link rel="alternate" hreflang="et" href="https://www.rushil.eu/tools/cut-planner/et/">
+<link rel="alternate" hreflang="x-default" href="https://www.rushil.eu/tools/cut-planner/en/">
+<meta property="og:type" content="website"><meta property="og:title" content="Zaagplan voor plaatmateriaal · Rushil Cut Planner">
+<meta property="og:description" content="Vergelijk plaatformaten, materiaalkosten en zaagplannen voor HPL, MDF, multiplex, OSB en meer."><meta property="og:url" content="https://www.rushil.eu/tools/cut-planner/nl/">
+<meta property="og:image" content="https://www.rushil.eu/tools/cut-planner/assets/social.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/mark.svg"><link rel="stylesheet" href="../style.css">
+<script async src="https://cloud.umami.is/script.js" data-website-id="4aadf47a-96e1-4f2c-b7d0-795fc8b1f2f0" data-domains="www.rushil.eu" data-exclude-search="true" data-exclude-hash="true"></script><script defer src="../track.js"></script><script defer src="words.js"></script><script defer src="../engine.js"></script><script defer src="../report.js"></script><script defer src="../app.js"></script>
+</head><body>
+<header><div class="wrap bar">
+<a class="brand" data-site="" aria-label="Terug naar Rushil" href="https://www.rushil.eu/nl/"><img width="19" height="19" src="../assets/mark.svg" alt="">RUSHIL DECOR</a>
+<span class="product">Cut Planner</span>
+<a class="text guide" href="#help">Uitleg</a><label class="lang"><span>NL⌄</span><select id="lang" aria-label="Nederlands"><option value="en" >EN · English</option><option value="ru" >RU · Русский</option><option value="de" >DE · Deutsch</option><option value="pl" >PL · Polski</option><option value="nl" selected>NL · Nederlands</option><option value="lt" >LT · Lietuvių</option><option value="lv" >LV · Latviešu</option><option value="et" >ET · Eesti</option></select></label>
+<a class="sample" data-site="request-samples/" href="https://www.rushil.eu/nl/request-samples/">Stalen aanvragen<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-6-6 6 6-6 6"/></svg></a></div></header>
+<main class="wrap">
+<div class="intro"><div><h1>Zaagplan voor plaatmateriaal</h1><p>Vergelijk plaatformaten, materiaalkosten en zaagplannen voor HPL, MDF, multiplex, OSB en meer.</p></div>
+<div class="tools">
+<button id="new"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Nieuw</button><button id="open"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 13v7h16v-7"/></svg>Openen</button>
+<button id="share"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 15l6-6m-5-3 1-1a5 5 0 0 1 7 7l-1 1m-3 5-1 1a5 5 0 0 1-7-7l1-1"/></svg>Delen</button><button id="export" class="black"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>Exporteren</button></div></div>
+<div id="banner" role="status" hidden></div>
+<button id="jump" class="black" hidden><span>Zaagplan ↓</span><b id="quick"></b></button>
+<div class="grid">
+<section id="editor" class="panel">
+<div class="editorTop"><h2>Projectnaam</h2><button class="text" id="examples">Voorbeelden ↓</button></div>
+<div class="projectName"><input id="name" aria-label="Projectnaam" placeholder="Projectnaam" maxlength="60" autocomplete="off"><span id="example">Voorbeeld</span></div>
+<div class="formLine"><label class="field"><span>Materiaal</span><select id="mat"></select></label><label class="field"><span>Dikte · mm</span><input id="thick" autocomplete="off" inputmode="decimal" maxlength="10" placeholder="mm"></label><label class="field"><span>Zaagsnede · mm</span><input id="kerf" autocomplete="off" inputmode="decimal" maxlength="10" ></label><label class="field"><span>Rand per zijde · mm</span><input id="trim" autocomplete="off" inputmode="decimal" maxlength="10" ></label></div>
+<div class="prices"><label class="field"><span>Valuta</span><select id="money"></select></label><label class="field"><span>Prijs / m²</span><input id="price" autocomplete="off" inputmode="decimal" maxlength="10" placeholder="Optioneel"></label></div>
+<div class="divider"></div>
+<div class="sectionTop"><h2>Zaaglijst <span id="num"></span></h2><button id="import" class="text">Plakken / CSV</button></div>
+<div class="units">mm</div><div class="line labels"><small>Deel</small><small>Lengte</small><small>Breedte</small><small>Aantal</small><small>Nerf</small></div>
+<div id="lines"></div>
+<button class="add" id="add"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Deel toevoegen</button>
+<p class="hint">R laat 90° draaien toe. L legt de lengte van het deel in de lengterichting van de plaat, W dwars. De plaatlengte loopt van links naar rechts.</p>
+<details id="stocks"><summary>Plaatformaten <span id="stockCount"></span></summary>
+<p class="hint">Elke regel is een apart scenario. Een lege prijs gebruikt de basisprijs. Maten zijn voorbeelden. Bevestig formaat, nerf en beschikbaarheid bij de leverancier.</p>
+<div class="stockLine labels"><small>Lengte</small><small>Breedte</small><small>Prijs / m²</small></div><div id="sizes"></div>
+<div class="row"><select id="preset" aria-label="Plaatformaten"></select><button class="add" id="addSize"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Formaat toevoegen</button></div></details>
+<p id="validation" role="alert" hidden></p>
+<button class="primary" id="calc">Bereken zaagplan<svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-6-6 6 6-6 6"/></svg></button>
+<div class="remember"><label><input id="remember" type="checkbox">Onthoud op dit apparaat</label><button class="text" id="restore" hidden>Herstel laatste project</button></div>
+</section>
+<section id="result" aria-label="Zaagplan" tabindex="-1"><div class="panel wait">Laden…</div></section>
+</div>
+<section id="help"><h2>Uitleg</h2>
+<div class="guideCols"><article><h3>Zaagplan</h3><p>Alleen doorgaande zaagsneden. Meerdere plannen per formaat zonder garantie op het minimum. Rand inclusief trim per zijde. De laatste snede mag voorbij de rand komen.</p><p>Indicatie. Controleer maten, speling en volgorde voor productie.</p></article><article><h3>Materiaalkosten</h3><p>Eén materiaal per project. Rendement is het aandeel van delen in de inkoopoppervlakte. Hele platen verdeeld naar deeloppervlak. Zonder arbeid, vervoer en restwaarde. Ontbreken prijzen, dan telt de oppervlakte.</p><p>Elke regel is een apart scenario. Een lege prijs gebruikt de basisprijs. Maten zijn voorbeelden. Bevestig formaat, nerf en beschikbaarheid bij de leverancier.</p></article><article><h3>Zaagvolgorde</h3><p>Trim eerst de vier randen. Nulpunt linksboven op de originele plaat. X verticaal vanaf links van het huidige werkstuk, Y horizontaal vanaf boven. Zaagsnede voorbij de maat.</p><p>1–60 regels, max. 500 delen · 1–8 formaten.</p></article></div></section>
+</main>
+<footer><div class="wrap"><a href="../../studio/index.html?lang=nl">← Rushil Professional Tools</a><a data-site="guides/panel-formats-and-yield/" href="https://www.rushil.eu/nl/guides/panel-formats-and-yield/">Formaten en rendement</a><a data-site="decors/" href="https://www.rushil.eu/nl/decors/">Bekijk decors</a><a data-site="request-samples/" href="https://www.rushil.eu/nl/request-samples/">Stalen aanvragen</a></div></footer>
+<dialog id="dialog" aria-labelledby="modalTitle"><div class="modal"><button id="close" aria-label="Sluiten">×</button><h2 id="modalTitle"></h2><div id="body"></div><p role="status" id="message"></p></div></dialog>
+<input type="file" id="file" hidden><div id="live" class="sr" role="status"></div>
+</body></html>

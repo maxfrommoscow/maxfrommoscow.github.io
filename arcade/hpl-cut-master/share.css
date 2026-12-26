@@ -1,0 +1,46 @@
+#shareResult{padding:11px 8px;min-height:48px}
+.textAction:hover{text-decoration:underline}
+#outcome{white-space:pre-line}
+#rival{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;border:1px solid #add5c1;background:#e4f2e9;border-radius:12px;padding:5px 10px 5px 16px}
+#rival strong{margin-right:12px;color:#0f654c}
+#rival span{font-size:.92rem}
+#leaveDuel{width:42px;height:40px;flex-shrink:0}
+.accept{font-size:1rem}
+.versus{display:flex;gap:15px;justify-content:space-between;margin:16px 0;padding:16px 22px;background:#144738;color:white;border-radius:12px}
+.versus>div{display:grid;gap:5px}
+.versus span{font-size:.84rem;color:#c1e6d5}
+.versus b{font-size:1.55rem}
+.textAction{min-height:40px;width:100%;margin-top:5px;color:var(--accent);font-weight:700;font-size:.94rem}
+#dialog:has(#sharing){width:min(474px,96%)}
+#dialog:has(#sharing) .modal{padding:21px 23px 15px}
+#dialog:has(#sharing) h2{margin-bottom:15px;font-size:1.25rem}
+#sharing{display:flex;flex-direction:column;gap:11px}
+.cardBox{width:min(100%,45vh);aspect-ratio:1;margin:auto;display:grid;place-items:center;overflow:hidden;border-radius:12px;background:#153e34;color:white}
+#sharePic{width:100%;height:auto;display:block;-webkit-touch-callout:default}
+#sharing a{color:inherit;text-decoration:none}
+#sharing a[aria-disabled=true]{opacity:.45;pointer-events:none}
+.channels,.shareTools{display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap}
+.channels a,.shareTools a,.shareTools button{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:1;min-height:44px;font-weight:700;font-size:.87rem;border:1px solid var(--line);border-radius:10px;padding:7px 6px}
+.channels a:nth-child(1){color:#12638e;background:#eaf6ff;border-color:#eaf6ff}
+.channels a:nth-child(2){color:#12623c;background:#e6f7ec;border-color:#e6f7ec}
+.channels a:nth-child(3){color:#145486;background:#e5eff9;border-color:#e5eff9}
+.channels a:nth-child(4){color:#2655a9;background:#ecf0ff;border-color:#ecf0ff}
+.channels a:hover,.shareTools a:hover,.shareTools button:hover{border-color:var(--accent)}
+.shareTools svg.ic{width:17px}
+#shareNotice{font-size:.82rem;color:#526960;text-align:center;min-height:2.8em}
+#copyFallback{width:100%;font:inherit;border:1px solid var(--line);border-radius:10px;padding:6px;height:90px}
+@media(min-width:561px) and (max-width:925px){#shareResult{grid-column:1/-1}}
+@media(max-width:500px){
+  #dialog:has(#sharing) .modal{padding:17px 14px 12px}
+  #dialog:has(#sharing) #close{right:11px;top:11px}
+  #dialog:has(#sharing) h2{font-size:1.06rem}
+  #sharing{gap:8px}.channels{display:grid;grid-template-columns:1fr 1fr}
+  .cardBox{width:min(100%,37svh)}
+  #rival strong{display:block}#rival span{font-size:.84rem}
+  .shareTools button,.shareTools a{font-size:.81rem}
+}
+@media(max-height:500px){.cardBox{width:200px}}
+
+#shareResult{background:#e5f4eb;color:#125a47;border-color:#cfe5da;grid-column:1/-1}
+#dialog:has(#sharing) h2{padding-right:36px}
+.channels a:focus-visible,.shareTools a:focus-visible{outline:3px solid #ec8c48;outline-offset:2px}
